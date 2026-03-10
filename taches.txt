@@ -1,0 +1,1 @@
+ 1-collecte,nettoyage et preparation desdonnees pour l'entrainement des modeles 
