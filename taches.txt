@@ -1,2 +1,3 @@
  1-collecte,nettoyage et preparation desdonnees pour l'entrainement des modeles 
  2-conception et implementation de modeles de machine learning ou deep learning 
+ 4- optimisation des hyperparametres et amelioration des performances du modéle.
